@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://siddhanthsingh01.github.io/byaj/sitemap.xml
